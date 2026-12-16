@@ -1,8 +1,28 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/almanac-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.1-alpha - 2026-12-16
+
+### Changed
+
+- The development requirements ask for the latest minor of each dependency (`doctrine/orm` 3.8, `doctrine/dbal` 4.6,
+  `doctrine/doctrine-bundle` 3.4, `twig/twig` 3.31, …).
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
+- Requires `phil/almanac` 0.2, the minor version published on 2026-12-08, and no earlier one.
+
+### Security
+
+- Requires `symfony/form`, `symfony/http-kernel` and `symfony/validator` 8.2.2: the security releases of Symfony of
+  2026-12-16 fix the advisories on the earlier versions, which are no longer accepted. The advisories fixed:
+  `symfony/form` `CVE-2026-151734` and `CVE-2026-149616`; `symfony/http-kernel` `CVE-2026-149617` (high),
+  `CVE-2026-149618`, `CVE-2026-149623`, `CVE-2026-149630`, `CVE-2026-149636`, `CVE-2026-149646`, `CVE-2026-150097` and
+  `CVE-2026-151743`; `symfony/validator` `CVE-2026-151738` (high).
 
 ## 0.2.0-alpha - 2026-11-20
 
