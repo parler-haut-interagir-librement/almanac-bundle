@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=1f58e7636800c9069189ce8363edbb781d55993c78731d23e96ed5ef43efe05b -->
+<!-- phil-dev source-sha256=804ce51b76be975d12b87baccde74f8c4b437a03361f80b57378df3a94e1a4e2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/almanac-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.2.1-alpha - 2026-12-16
 
